@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Durgeshwari_codes&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Aspiring%20MERN%20Stack%20Developer&descAlignY=60&descSize=18)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=800&color=FF6EFF&center=true&vCenter=true&multiline=true&width=700&height=100&lines=🚀+MERN+Stack+Developer;💡+DSA+%7C+C%2B%2B+%7C+Python+%7C+C;🌟+Building+Real-World+Projects;✨+Open+Source+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=FF6EFF&center=true&vCenter=true&width=700&lines=🚀+Aspiring+MERN+Stack+Developer;💡+DSA+%7C+C%2B%2B+%7C+Python+%7C+C;🌟+Building+Real-World+Projects;✨+Open+Source+Enthusiast" alt="Typing SVG" />
 
 <br/>
 
@@ -97,11 +97,14 @@ class Durgeshwari:
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## 🏆 GitHub Trophies
+## 🏆 Achievements
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=durgeshwari-core&theme=radical&no-frame=true&no-bg=true&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+![Repos Badge](https://img.shields.io/badge/Repositories-10-FF6EFF?style=for-the-badge&logo=github&logoColor=white)
+![Contributions](https://img.shields.io/badge/Contributions-190+-FFD700?style=for-the-badge&logo=git&logoColor=white)
+![Streak](https://img.shields.io/badge/Current_Streak-Active-00FF88?style=for-the-badge&logo=fire&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open_Source-Lover-FF6B6B?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 
 </div>
 
@@ -109,7 +112,17 @@ class Durgeshwari:
 
 ## 📈 Contribution Graph
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=durgeshwari-core&theme=redical&hide_border=true&bg_color=0D1117&color=FF6EFF&line=FFD700&point=FF6EFF&area=true&area_color=FF6EFF)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=durgeshwari-core&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=FF6EFF&line=FFD700&point=FF6EFF&area=true)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/durgeshwari-core/durgeshwari-core/output/github-contribution-grid-snake-dark.svg)
+
+</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
